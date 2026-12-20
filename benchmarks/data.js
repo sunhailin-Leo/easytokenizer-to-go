@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797775579315,
+  "lastUpdate": 1797779989735,
   "repoUrl": "https://github.com/sunhailin-Leo/easytokenizer-to-go",
   "entries": {
     "Benchmark": [
@@ -8676,6 +8676,534 @@ window.BENCHMARK_DATA = {
             "value": 18,
             "unit": "allocs/op",
             "extra": "89283 times\n4 procs"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "49699333+dependabot[bot]@users.noreply.github.com",
+            "name": "dependabot[bot]",
+            "username": "dependabot[bot]"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "d65d24a3d3f81ef78d2d7dd8c78e045ea10a96c7",
+          "message": "Bump golang.org/x/text from 0.44.0 to 0.45.0 (#71)\n\nBumps [golang.org/x/text](https://github.com/golang/text) from 0.44.0 to 0.45.0.\n- [Release notes](https://github.com/golang/text/releases)\n- [Commits](https://github.com/golang/text/compare/v0.44.0...v0.45.0)\n\n---\nupdated-dependencies:\n- dependency-name: golang.org/x/text\n  dependency-version: 0.45.0\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-20T07:18:10-08:00",
+          "tree_id": "08fc90c324d9385c64113bbcb949b5e9c6dfb2ed",
+          "url": "https://github.com/sunhailin-Leo/easytokenizer-to-go/commit/d65d24a3d3f81ef78d2d7dd8c78e045ea10a96c7"
+        },
+        "date": 1797779989043,
+        "tool": "go",
+        "benches": [
+          {
+            "name": "BenchmarkScanAlnumRun (github.com/sunhailin-Leo/easytokenizer-to-go)",
+            "value": 83.22,
+            "unit": "ns/op\t       0 B/op\t       0 allocs/op",
+            "extra": "14791530 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkScanAlnumRun (github.com/sunhailin-Leo/easytokenizer-to-go) - ns/op",
+            "value": 83.22,
+            "unit": "ns/op",
+            "extra": "14791530 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkScanAlnumRun (github.com/sunhailin-Leo/easytokenizer-to-go) - B/op",
+            "value": 0,
+            "unit": "B/op",
+            "extra": "14791530 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkScanAlnumRun (github.com/sunhailin-Leo/easytokenizer-to-go) - allocs/op",
+            "value": 0,
+            "unit": "allocs/op",
+            "extra": "14791530 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkScanAlnumRunShort (github.com/sunhailin-Leo/easytokenizer-to-go)",
+            "value": 13.26,
+            "unit": "ns/op\t       0 B/op\t       0 allocs/op",
+            "extra": "87633374 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkScanAlnumRunShort (github.com/sunhailin-Leo/easytokenizer-to-go) - ns/op",
+            "value": 13.26,
+            "unit": "ns/op",
+            "extra": "87633374 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkScanAlnumRunShort (github.com/sunhailin-Leo/easytokenizer-to-go) - B/op",
+            "value": 0,
+            "unit": "B/op",
+            "extra": "87633374 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkScanAlnumRunShort (github.com/sunhailin-Leo/easytokenizer-to-go) - allocs/op",
+            "value": 0,
+            "unit": "allocs/op",
+            "extra": "87633374 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkScanAllASCIIAlnum (github.com/sunhailin-Leo/easytokenizer-to-go)",
+            "value": 3.387,
+            "unit": "ns/op\t       0 B/op\t       0 allocs/op",
+            "extra": "354707259 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkScanAllASCIIAlnum (github.com/sunhailin-Leo/easytokenizer-to-go) - ns/op",
+            "value": 3.387,
+            "unit": "ns/op",
+            "extra": "354707259 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkScanAllASCIIAlnum (github.com/sunhailin-Leo/easytokenizer-to-go) - B/op",
+            "value": 0,
+            "unit": "B/op",
+            "extra": "354707259 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkScanAllASCIIAlnum (github.com/sunhailin-Leo/easytokenizer-to-go) - allocs/op",
+            "value": 0,
+            "unit": "allocs/op",
+            "extra": "354707259 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkScanCountCodepointsASCII (github.com/sunhailin-Leo/easytokenizer-to-go)",
+            "value": 102.3,
+            "unit": "ns/op\t       0 B/op\t       0 allocs/op",
+            "extra": "11716634 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkScanCountCodepointsASCII (github.com/sunhailin-Leo/easytokenizer-to-go) - ns/op",
+            "value": 102.3,
+            "unit": "ns/op",
+            "extra": "11716634 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkScanCountCodepointsASCII (github.com/sunhailin-Leo/easytokenizer-to-go) - B/op",
+            "value": 0,
+            "unit": "B/op",
+            "extra": "11716634 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkScanCountCodepointsASCII (github.com/sunhailin-Leo/easytokenizer-to-go) - allocs/op",
+            "value": 0,
+            "unit": "allocs/op",
+            "extra": "11716634 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkScanCountCodepointsCJK (github.com/sunhailin-Leo/easytokenizer-to-go)",
+            "value": 61.47,
+            "unit": "ns/op\t       0 B/op\t       0 allocs/op",
+            "extra": "19353579 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkScanCountCodepointsCJK (github.com/sunhailin-Leo/easytokenizer-to-go) - ns/op",
+            "value": 61.47,
+            "unit": "ns/op",
+            "extra": "19353579 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkScanCountCodepointsCJK (github.com/sunhailin-Leo/easytokenizer-to-go) - B/op",
+            "value": 0,
+            "unit": "B/op",
+            "extra": "19353579 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkScanCountCodepointsCJK (github.com/sunhailin-Leo/easytokenizer-to-go) - allocs/op",
+            "value": 0,
+            "unit": "allocs/op",
+            "extra": "19353579 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkScanCountCodepointsShort (github.com/sunhailin-Leo/easytokenizer-to-go)",
+            "value": 3.17,
+            "unit": "ns/op\t       0 B/op\t       0 allocs/op",
+            "extra": "363266346 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkScanCountCodepointsShort (github.com/sunhailin-Leo/easytokenizer-to-go) - ns/op",
+            "value": 3.17,
+            "unit": "ns/op",
+            "extra": "363266346 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkScanCountCodepointsShort (github.com/sunhailin-Leo/easytokenizer-to-go) - B/op",
+            "value": 0,
+            "unit": "B/op",
+            "extra": "363266346 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkScanCountCodepointsShort (github.com/sunhailin-Leo/easytokenizer-to-go) - allocs/op",
+            "value": 0,
+            "unit": "allocs/op",
+            "extra": "363266346 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkScanNextSpecialStart (github.com/sunhailin-Leo/easytokenizer-to-go)",
+            "value": 4.465,
+            "unit": "ns/op\t       0 B/op\t       0 allocs/op",
+            "extra": "270371872 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkScanNextSpecialStart (github.com/sunhailin-Leo/easytokenizer-to-go) - ns/op",
+            "value": 4.465,
+            "unit": "ns/op",
+            "extra": "270371872 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkScanNextSpecialStart (github.com/sunhailin-Leo/easytokenizer-to-go) - B/op",
+            "value": 0,
+            "unit": "B/op",
+            "extra": "270371872 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkScanNextSpecialStart (github.com/sunhailin-Leo/easytokenizer-to-go) - allocs/op",
+            "value": 0,
+            "unit": "allocs/op",
+            "extra": "270371872 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkScanNextSpecialStartScalar (github.com/sunhailin-Leo/easytokenizer-to-go)",
+            "value": 75.28,
+            "unit": "ns/op\t       0 B/op\t       0 allocs/op",
+            "extra": "15817754 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkScanNextSpecialStartScalar (github.com/sunhailin-Leo/easytokenizer-to-go) - ns/op",
+            "value": 75.28,
+            "unit": "ns/op",
+            "extra": "15817754 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkScanNextSpecialStartScalar (github.com/sunhailin-Leo/easytokenizer-to-go) - B/op",
+            "value": 0,
+            "unit": "B/op",
+            "extra": "15817754 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkScanNextSpecialStartScalar (github.com/sunhailin-Leo/easytokenizer-to-go) - allocs/op",
+            "value": 0,
+            "unit": "allocs/op",
+            "extra": "15817754 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkScanNextSpecialStartHit (github.com/sunhailin-Leo/easytokenizer-to-go)",
+            "value": 4.678,
+            "unit": "ns/op\t       0 B/op\t       0 allocs/op",
+            "extra": "256285418 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkScanNextSpecialStartHit (github.com/sunhailin-Leo/easytokenizer-to-go) - ns/op",
+            "value": 4.678,
+            "unit": "ns/op",
+            "extra": "256285418 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkScanNextSpecialStartHit (github.com/sunhailin-Leo/easytokenizer-to-go) - B/op",
+            "value": 0,
+            "unit": "B/op",
+            "extra": "256285418 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkScanNextSpecialStartHit (github.com/sunhailin-Leo/easytokenizer-to-go) - allocs/op",
+            "value": 0,
+            "unit": "allocs/op",
+            "extra": "256285418 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkScanNextSpecialStartHitScalar (github.com/sunhailin-Leo/easytokenizer-to-go)",
+            "value": 74.62,
+            "unit": "ns/op\t       0 B/op\t       0 allocs/op",
+            "extra": "16009060 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkScanNextSpecialStartHitScalar (github.com/sunhailin-Leo/easytokenizer-to-go) - ns/op",
+            "value": 74.62,
+            "unit": "ns/op",
+            "extra": "16009060 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkScanNextSpecialStartHitScalar (github.com/sunhailin-Leo/easytokenizer-to-go) - B/op",
+            "value": 0,
+            "unit": "B/op",
+            "extra": "16009060 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkScanNextSpecialStartHitScalar (github.com/sunhailin-Leo/easytokenizer-to-go) - allocs/op",
+            "value": 0,
+            "unit": "allocs/op",
+            "extra": "16009060 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkScanNextSpecialStartShort (github.com/sunhailin-Leo/easytokenizer-to-go)",
+            "value": 1.705,
+            "unit": "ns/op\t       0 B/op\t       0 allocs/op",
+            "extra": "707423032 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkScanNextSpecialStartShort (github.com/sunhailin-Leo/easytokenizer-to-go) - ns/op",
+            "value": 1.705,
+            "unit": "ns/op",
+            "extra": "707423032 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkScanNextSpecialStartShort (github.com/sunhailin-Leo/easytokenizer-to-go) - B/op",
+            "value": 0,
+            "unit": "B/op",
+            "extra": "707423032 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkScanNextSpecialStartShort (github.com/sunhailin-Leo/easytokenizer-to-go) - allocs/op",
+            "value": 0,
+            "unit": "allocs/op",
+            "extra": "707423032 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkScanNextSpecialStartShortScalar (github.com/sunhailin-Leo/easytokenizer-to-go)",
+            "value": 2.352,
+            "unit": "ns/op\t       0 B/op\t       0 allocs/op",
+            "extra": "512598232 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkScanNextSpecialStartShortScalar (github.com/sunhailin-Leo/easytokenizer-to-go) - ns/op",
+            "value": 2.352,
+            "unit": "ns/op",
+            "extra": "512598232 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkScanNextSpecialStartShortScalar (github.com/sunhailin-Leo/easytokenizer-to-go) - B/op",
+            "value": 0,
+            "unit": "B/op",
+            "extra": "512598232 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkScanNextSpecialStartShortScalar (github.com/sunhailin-Leo/easytokenizer-to-go) - allocs/op",
+            "value": 0,
+            "unit": "allocs/op",
+            "extra": "512598232 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkChineseEncode (github.com/sunhailin-Leo/easytokenizer-to-go/test)",
+            "value": 1013,
+            "unit": "ns/op\t    1320 B/op\t       9 allocs/op",
+            "extra": "1000000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkChineseEncode (github.com/sunhailin-Leo/easytokenizer-to-go/test) - ns/op",
+            "value": 1013,
+            "unit": "ns/op",
+            "extra": "1000000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkChineseEncode (github.com/sunhailin-Leo/easytokenizer-to-go/test) - B/op",
+            "value": 1320,
+            "unit": "B/op",
+            "extra": "1000000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkChineseEncode (github.com/sunhailin-Leo/easytokenizer-to-go/test) - allocs/op",
+            "value": 9,
+            "unit": "allocs/op",
+            "extra": "1000000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkChineseEncodeWithIds (github.com/sunhailin-Leo/easytokenizer-to-go/test)",
+            "value": 1143,
+            "unit": "ns/op\t    1704 B/op\t      11 allocs/op",
+            "extra": "975402 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkChineseEncodeWithIds (github.com/sunhailin-Leo/easytokenizer-to-go/test) - ns/op",
+            "value": 1143,
+            "unit": "ns/op",
+            "extra": "975402 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkChineseEncodeWithIds (github.com/sunhailin-Leo/easytokenizer-to-go/test) - B/op",
+            "value": 1704,
+            "unit": "B/op",
+            "extra": "975402 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkChineseEncodeWithIds (github.com/sunhailin-Leo/easytokenizer-to-go/test) - allocs/op",
+            "value": 11,
+            "unit": "allocs/op",
+            "extra": "975402 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkChineseWordPieceTokenize (github.com/sunhailin-Leo/easytokenizer-to-go/test)",
+            "value": 1019,
+            "unit": "ns/op\t    1304 B/op\t       8 allocs/op",
+            "extra": "1000000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkChineseWordPieceTokenize (github.com/sunhailin-Leo/easytokenizer-to-go/test) - ns/op",
+            "value": 1019,
+            "unit": "ns/op",
+            "extra": "1000000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkChineseWordPieceTokenize (github.com/sunhailin-Leo/easytokenizer-to-go/test) - B/op",
+            "value": 1304,
+            "unit": "B/op",
+            "extra": "1000000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkChineseWordPieceTokenize (github.com/sunhailin-Leo/easytokenizer-to-go/test) - allocs/op",
+            "value": 8,
+            "unit": "allocs/op",
+            "extra": "1000000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkThaiEncode (github.com/sunhailin-Leo/easytokenizer-to-go/test)",
+            "value": 4102,
+            "unit": "ns/op\t    3144 B/op\t      16 allocs/op",
+            "extra": "265335 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkThaiEncode (github.com/sunhailin-Leo/easytokenizer-to-go/test) - ns/op",
+            "value": 4102,
+            "unit": "ns/op",
+            "extra": "265335 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkThaiEncode (github.com/sunhailin-Leo/easytokenizer-to-go/test) - B/op",
+            "value": 3144,
+            "unit": "B/op",
+            "extra": "265335 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkThaiEncode (github.com/sunhailin-Leo/easytokenizer-to-go/test) - allocs/op",
+            "value": 16,
+            "unit": "allocs/op",
+            "extra": "265335 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkThaiEncodeWithIds (github.com/sunhailin-Leo/easytokenizer-to-go/test)",
+            "value": 4242,
+            "unit": "ns/op\t    3656 B/op\t      18 allocs/op",
+            "extra": "257053 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkThaiEncodeWithIds (github.com/sunhailin-Leo/easytokenizer-to-go/test) - ns/op",
+            "value": 4242,
+            "unit": "ns/op",
+            "extra": "257053 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkThaiEncodeWithIds (github.com/sunhailin-Leo/easytokenizer-to-go/test) - B/op",
+            "value": 3656,
+            "unit": "B/op",
+            "extra": "257053 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkThaiEncodeWithIds (github.com/sunhailin-Leo/easytokenizer-to-go/test) - allocs/op",
+            "value": 18,
+            "unit": "allocs/op",
+            "extra": "257053 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkThaiWordPieceTokenize (github.com/sunhailin-Leo/easytokenizer-to-go/test)",
+            "value": 4297,
+            "unit": "ns/op\t    4184 B/op\t      15 allocs/op",
+            "extra": "255159 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkThaiWordPieceTokenize (github.com/sunhailin-Leo/easytokenizer-to-go/test) - ns/op",
+            "value": 4297,
+            "unit": "ns/op",
+            "extra": "255159 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkThaiWordPieceTokenize (github.com/sunhailin-Leo/easytokenizer-to-go/test) - B/op",
+            "value": 4184,
+            "unit": "B/op",
+            "extra": "255159 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkThaiWordPieceTokenize (github.com/sunhailin-Leo/easytokenizer-to-go/test) - allocs/op",
+            "value": 15,
+            "unit": "allocs/op",
+            "extra": "255159 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEnglishEncode (github.com/sunhailin-Leo/easytokenizer-to-go/test)",
+            "value": 10620,
+            "unit": "ns/op\t    9096 B/op\t      19 allocs/op",
+            "extra": "113250 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEnglishEncode (github.com/sunhailin-Leo/easytokenizer-to-go/test) - ns/op",
+            "value": 10620,
+            "unit": "ns/op",
+            "extra": "113250 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEnglishEncode (github.com/sunhailin-Leo/easytokenizer-to-go/test) - B/op",
+            "value": 9096,
+            "unit": "B/op",
+            "extra": "113250 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEnglishEncode (github.com/sunhailin-Leo/easytokenizer-to-go/test) - allocs/op",
+            "value": 19,
+            "unit": "allocs/op",
+            "extra": "113250 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEnglishEncodeWithIds (github.com/sunhailin-Leo/easytokenizer-to-go/test)",
+            "value": 10888,
+            "unit": "ns/op\t   10120 B/op\t      21 allocs/op",
+            "extra": "109398 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEnglishEncodeWithIds (github.com/sunhailin-Leo/easytokenizer-to-go/test) - ns/op",
+            "value": 10888,
+            "unit": "ns/op",
+            "extra": "109398 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEnglishEncodeWithIds (github.com/sunhailin-Leo/easytokenizer-to-go/test) - B/op",
+            "value": 10120,
+            "unit": "B/op",
+            "extra": "109398 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEnglishEncodeWithIds (github.com/sunhailin-Leo/easytokenizer-to-go/test) - allocs/op",
+            "value": 21,
+            "unit": "allocs/op",
+            "extra": "109398 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEnglishWordPieceTokenize (github.com/sunhailin-Leo/easytokenizer-to-go/test)",
+            "value": 11496,
+            "unit": "ns/op\t   11592 B/op\t      18 allocs/op",
+            "extra": "102747 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEnglishWordPieceTokenize (github.com/sunhailin-Leo/easytokenizer-to-go/test) - ns/op",
+            "value": 11496,
+            "unit": "ns/op",
+            "extra": "102747 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEnglishWordPieceTokenize (github.com/sunhailin-Leo/easytokenizer-to-go/test) - B/op",
+            "value": 11592,
+            "unit": "B/op",
+            "extra": "102747 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEnglishWordPieceTokenize (github.com/sunhailin-Leo/easytokenizer-to-go/test) - allocs/op",
+            "value": 18,
+            "unit": "allocs/op",
+            "extra": "102747 times\n4 procs"
           }
         ]
       }
