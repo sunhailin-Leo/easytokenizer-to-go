@@ -17,13 +17,11 @@ jobs:
         with:
           go-version: 1.27.x
           check-latest: true
-      # securego/gosec's published image ships a Go 1.26 toolchain, which
-      # refuses to load a module targeting go 1.27. Building gosec with the
-      # toolchain installed above keeps the scanner and the code it analyses
-      # on the same Go release.
+      # Build the scanner with the CI Go toolchain, and use a release
+      # whose package loader understands Go 1.27 export data.
       - name: Install Gosec
         run: |
           export GO111MODULE=on
-          go install github.com/securego/gosec/v2/cmd/gosec@v2.27.1
+          go install github.com/securego/gosec/v2/cmd/gosec@v2.30.0
       - name: Run Gosec Security Scanner
         run: "`go env GOPATH`/bin/gosec -exclude=G103,G104,G115,G304,G402 ./..."
