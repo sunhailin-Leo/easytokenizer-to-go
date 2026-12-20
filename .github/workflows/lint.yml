@@ -17,8 +17,6 @@ jobs:
       - name: Run golangci-lint
         uses: golangci/golangci-lint-action@v8
         with:
-          # v2.13.2 is the first release line built with a Go toolchain
-          # (1.27.0) that can load a module targeting go 1.27; older
-          # golangci-lint binaries refuse the go directive outright.
-          version: v2.13.2
+          # Keep the analyzer compatible with Go 1.27 export data.
+          version: v2.16.0
           args: --enable=nolintlint,gochecknoinits,bodyclose --verbose
