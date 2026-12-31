@@ -15,7 +15,7 @@ jobs:
       - run: go version
       #- run: diff -u <(echo -n) <(gofmt -d .)
       - name: Run golangci-lint
-        uses: golangci/golangci-lint-action@v8
+        uses: golangci/golangci-lint-action@v10
         with:
           # Keep the analyzer compatible with Go 1.27 export data.
           version: v2.16.0
